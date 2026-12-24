@@ -3,7 +3,7 @@
 
 package:
   name: r-survauc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cc367259a57e184c7bad3df237a4ca1b5fd1122d780bfbc9ecef455a44aaeb01
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
